@@ -1,0 +1,2832 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050611" />
+  <title>RESTRICTED VIP ACCESS</title>
+  <style id="tailwind-styles">
+/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+      "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+      "Segoe UI Symbol", "Noto Color Emoji";
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+      "Courier New", monospace;
+    --color-amber-200: oklch(92.4% 0.12 95.746);
+    --color-amber-300: oklch(87.9% 0.169 91.605);
+    --color-amber-400: oklch(82.8% 0.189 84.429);
+    --color-lime-300: oklch(89.7% 0.196 126.665);
+    --color-lime-400: oklch(84.1% 0.238 128.85);
+    --color-emerald-400: oklch(76.5% 0.177 163.223);
+    --color-cyan-200: oklch(91.7% 0.08 205.041);
+    --color-cyan-300: oklch(86.5% 0.127 207.078);
+    --color-cyan-400: oklch(78.9% 0.154 211.53);
+    --color-cyan-500: oklch(71.5% 0.143 215.221);
+    --color-sky-400: oklch(74.6% 0.16 232.661);
+    --color-violet-500: oklch(60.6% 0.25 292.717);
+    --color-violet-600: oklch(54.1% 0.281 293.009);
+    --color-fuchsia-200: oklch(90.3% 0.076 319.62);
+    --color-fuchsia-400: oklch(74% 0.238 322.16);
+    --color-fuchsia-500: oklch(66.7% 0.295 322.15);
+    --color-pink-200: oklch(89.9% 0.061 343.231);
+    --color-pink-300: oklch(82.3% 0.12 346.018);
+    --color-pink-400: oklch(71.8% 0.202 349.761);
+    --color-pink-500: oklch(65.6% 0.241 354.308);
+    --color-rose-300: oklch(81% 0.117 11.638);
+    --color-rose-500: oklch(64.5% 0.246 16.439);
+    --color-slate-100: oklch(96.8% 0.007 247.896);
+    --color-slate-200: oklch(92.9% 0.013 255.508);
+    --color-slate-300: oklch(86.9% 0.022 252.894);
+    --color-slate-500: oklch(55.4% 0.046 257.417);
+    --color-slate-600: oklch(44.6% 0.043 257.281);
+    --color-slate-700: oklch(37.2% 0.044 257.287);
+    --color-slate-800: oklch(27.9% 0.041 260.031);
+    --color-slate-900: oklch(20.8% 0.042 265.755);
+    --color-slate-950: oklch(12.9% 0.042 264.695);
+    --color-white: #fff;
+    --spacing: 0.25rem;
+    --container-md: 28rem;
+    --container-xl: 36rem;
+    --text-xs: 0.75rem;
+    --text-xs--line-height: calc(1 / 0.75);
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --text-base: 1rem;
+    --text-base--line-height: calc(1.5 / 1);
+    --text-lg: 1.125rem;
+    --text-lg--line-height: calc(1.75 / 1.125);
+    --text-xl: 1.25rem;
+    --text-xl--line-height: calc(1.75 / 1.25);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    --font-weight-black: 900;
+    --tracking-tight: -0.025em;
+    --tracking-wide: 0.025em;
+    --tracking-wider: 0.05em;
+    --tracking-widest: 0.1em;
+    --leading-tight: 1.25;
+    --leading-relaxed: 1.625;
+    --radius-xl: 0.75rem;
+    --radius-2xl: 1rem;
+    --radius-3xl: 1.5rem;
+    --ease-out: cubic-bezier(0, 0, 0.2, 1);
+    --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+    --animate-ping: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+    --animate-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    --blur-md: 12px;
+    --blur-xl: 24px;
+    --blur-3xl: 64px;
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring:where(:not(iframe)) {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type="button"], [type="reset"], [type="submit"]), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden="until-found"])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .pointer-events-none {
+    pointer-events: none;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border-width: 0;
+  }
+  .absolute {
+    position: absolute;
+  }
+  .fixed {
+    position: fixed;
+  }
+  .relative {
+    position: relative;
+  }
+  .inset-0 {
+    inset: 0px;
+  }
+  .-top-28 {
+    top: calc(var(--spacing) * -28);
+  }
+  .top-1\/2 {
+    top: calc(1 / 2 * 100%);
+  }
+  .-right-24 {
+    right: calc(var(--spacing) * -24);
+  }
+  .-bottom-28 {
+    bottom: calc(var(--spacing) * -28);
+  }
+  .-left-24 {
+    left: calc(var(--spacing) * -24);
+  }
+  .left-1\/2 {
+    left: calc(1 / 2 * 100%);
+  }
+  .z-0 {
+    z-index: 0;
+  }
+  .z-10 {
+    z-index: 10;
+  }
+  .z-40 {
+    z-index: 40;
+  }
+  .z-50 {
+    z-index: 50;
+  }
+  .mx-auto {
+    margin-inline: auto;
+  }
+  .-mt-5 {
+    margin-top: calc(var(--spacing) * -5);
+  }
+  .mt-1\.5 {
+    margin-top: calc(var(--spacing) * 1.5);
+  }
+  .mt-2 {
+    margin-top: calc(var(--spacing) * 2);
+  }
+  .mt-2\.5 {
+    margin-top: calc(var(--spacing) * 2.5);
+  }
+  .mt-3 {
+    margin-top: calc(var(--spacing) * 3);
+  }
+  .mt-4 {
+    margin-top: calc(var(--spacing) * 4);
+  }
+  .mt-5 {
+    margin-top: calc(var(--spacing) * 5);
+  }
+  .mt-6 {
+    margin-top: calc(var(--spacing) * 6);
+  }
+  .mt-7 {
+    margin-top: calc(var(--spacing) * 7);
+  }
+  .mt-8 {
+    margin-top: calc(var(--spacing) * 8);
+  }
+  .mb-2 {
+    margin-bottom: calc(var(--spacing) * 2);
+  }
+  .mb-3 {
+    margin-bottom: calc(var(--spacing) * 3);
+  }
+  .mb-5 {
+    margin-bottom: calc(var(--spacing) * 5);
+  }
+  .mb-6 {
+    margin-bottom: calc(var(--spacing) * 6);
+  }
+  .mb-7 {
+    margin-bottom: calc(var(--spacing) * 7);
+  }
+  .block {
+    display: block;
+  }
+  .flex {
+    display: flex;
+  }
+  .grid {
+    display: grid;
+  }
+  .hidden {
+    display: none;
+  }
+  .inline-flex {
+    display: inline-flex;
+  }
+  .h-2 {
+    height: calc(var(--spacing) * 2);
+  }
+  .h-3\.5 {
+    height: calc(var(--spacing) * 3.5);
+  }
+  .h-4 {
+    height: calc(var(--spacing) * 4);
+  }
+  .h-5 {
+    height: calc(var(--spacing) * 5);
+  }
+  .h-8 {
+    height: calc(var(--spacing) * 8);
+  }
+  .h-14 {
+    height: calc(var(--spacing) * 14);
+  }
+  .h-16 {
+    height: calc(var(--spacing) * 16);
+  }
+  .h-80 {
+    height: calc(var(--spacing) * 80);
+  }
+  .h-96 {
+    height: calc(var(--spacing) * 96);
+  }
+  .h-full {
+    height: 100%;
+  }
+  .min-h-\[20px\] {
+    min-height: 20px;
+  }
+  .min-h-\[48px\] {
+    min-height: 48px;
+  }
+  .min-h-\[54px\] {
+    min-height: 54px;
+  }
+  .min-h-\[100dvh\] {
+    min-height: 100dvh;
+  }
+  .w-2 {
+    width: calc(var(--spacing) * 2);
+  }
+  .w-3\.5 {
+    width: calc(var(--spacing) * 3.5);
+  }
+  .w-4 {
+    width: calc(var(--spacing) * 4);
+  }
+  .w-5 {
+    width: calc(var(--spacing) * 5);
+  }
+  .w-8 {
+    width: calc(var(--spacing) * 8);
+  }
+  .w-16 {
+    width: calc(var(--spacing) * 16);
+  }
+  .w-24 {
+    width: calc(var(--spacing) * 24);
+  }
+  .w-80 {
+    width: calc(var(--spacing) * 80);
+  }
+  .w-96 {
+    width: calc(var(--spacing) * 96);
+  }
+  .w-full {
+    width: 100%;
+  }
+  .max-w-md {
+    max-width: var(--container-md);
+  }
+  .max-w-xl {
+    max-width: var(--container-xl);
+  }
+  .shrink-0 {
+    flex-shrink: 0;
+  }
+  .-translate-x-1\/2 {
+    --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .-translate-y-1\/2 {
+    --tw-translate-y: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .scale-95 {
+    --tw-scale-x: 95%;
+    --tw-scale-y: 95%;
+    --tw-scale-z: 95%;
+    scale: var(--tw-scale-x) var(--tw-scale-y);
+  }
+  .transform {
+    transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
+  }
+  .animate-ping {
+    animation: var(--animate-ping);
+  }
+  .animate-pulse {
+    animation: var(--animate-pulse);
+  }
+  .cursor-pointer {
+    cursor: pointer;
+  }
+  .resize {
+    resize: both;
+  }
+  .flex-col {
+    flex-direction: column;
+  }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+  .items-center {
+    align-items: center;
+  }
+  .justify-between {
+    justify-content: space-between;
+  }
+  .justify-center {
+    justify-content: center;
+  }
+  .justify-end {
+    justify-content: flex-end;
+  }
+  .gap-1\.5 {
+    gap: calc(var(--spacing) * 1.5);
+  }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
+  }
+  .gap-2\.5 {
+    gap: calc(var(--spacing) * 2.5);
+  }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
+  }
+  :where(.space-y-4 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 4) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 4) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-5 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 5) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 5) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  .overflow-hidden {
+    overflow: hidden;
+  }
+  .rounded-2xl {
+    border-radius: var(--radius-2xl);
+  }
+  .rounded-3xl {
+    border-radius: var(--radius-3xl);
+  }
+  .rounded-full {
+    border-radius: calc(infinity * 1px);
+  }
+  .rounded-xl {
+    border-radius: var(--radius-xl);
+  }
+  .border {
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+  }
+  .border-t {
+    border-top-style: var(--tw-border-style);
+    border-top-width: 1px;
+  }
+  .border-cyan-400\/25 {
+    border-color: color-mix(in srgb, oklch(78.9% 0.154 211.53) 25%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-cyan-400) 25%, transparent);
+    }
+  }
+  .border-cyan-400\/30 {
+    border-color: color-mix(in srgb, oklch(78.9% 0.154 211.53) 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-cyan-400) 30%, transparent);
+    }
+  }
+  .border-cyan-400\/35 {
+    border-color: color-mix(in srgb, oklch(78.9% 0.154 211.53) 35%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-cyan-400) 35%, transparent);
+    }
+  }
+  .border-pink-400\/30 {
+    border-color: color-mix(in srgb, oklch(71.8% 0.202 349.761) 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-pink-400) 30%, transparent);
+    }
+  }
+  .border-rose-500\/50 {
+    border-color: color-mix(in srgb, oklch(64.5% 0.246 16.439) 50%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-rose-500) 50%, transparent);
+    }
+  }
+  .border-slate-700\/80 {
+    border-color: color-mix(in srgb, oklch(37.2% 0.044 257.287) 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-slate-700) 80%, transparent);
+    }
+  }
+  .border-white\/10 {
+    border-color: color-mix(in srgb, #fff 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-white) 10%, transparent);
+    }
+  }
+  .border-white\/15 {
+    border-color: color-mix(in srgb, #fff 15%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-white) 15%, transparent);
+    }
+  }
+  .border-white\/20 {
+    border-color: color-mix(in srgb, #fff 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-white) 20%, transparent);
+    }
+  }
+  .bg-\[\#050611\] {
+    background-color: #050611;
+  }
+  .bg-amber-200 {
+    background-color: var(--color-amber-200);
+  }
+  .bg-amber-300 {
+    background-color: var(--color-amber-300);
+  }
+  .bg-cyan-300 {
+    background-color: var(--color-cyan-300);
+  }
+  .bg-cyan-400 {
+    background-color: var(--color-cyan-400);
+  }
+  .bg-cyan-500\/10 {
+    background-color: color-mix(in srgb, oklch(71.5% 0.143 215.221) 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-cyan-500) 10%, transparent);
+    }
+  }
+  .bg-cyan-500\/20 {
+    background-color: color-mix(in srgb, oklch(71.5% 0.143 215.221) 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-cyan-500) 20%, transparent);
+    }
+  }
+  .bg-fuchsia-400 {
+    background-color: var(--color-fuchsia-400);
+  }
+  .bg-fuchsia-500\/20 {
+    background-color: color-mix(in srgb, oklch(66.7% 0.295 322.15) 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-fuchsia-500) 20%, transparent);
+    }
+  }
+  .bg-lime-300 {
+    background-color: var(--color-lime-300);
+  }
+  .bg-pink-300 {
+    background-color: var(--color-pink-300);
+  }
+  .bg-rose-500\/15 {
+    background-color: color-mix(in srgb, oklch(64.5% 0.246 16.439) 15%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-rose-500) 15%, transparent);
+    }
+  }
+  .bg-slate-900\/75 {
+    background-color: color-mix(in srgb, oklch(20.8% 0.042 265.755) 75%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-slate-900) 75%, transparent);
+    }
+  }
+  .bg-slate-900\/80 {
+    background-color: color-mix(in srgb, oklch(20.8% 0.042 265.755) 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-slate-900) 80%, transparent);
+    }
+  }
+  .bg-slate-900\/90 {
+    background-color: color-mix(in srgb, oklch(20.8% 0.042 265.755) 90%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-slate-900) 90%, transparent);
+    }
+  }
+  .bg-slate-950\/55 {
+    background-color: color-mix(in srgb, oklch(12.9% 0.042 264.695) 55%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-slate-950) 55%, transparent);
+    }
+  }
+  .bg-slate-950\/85 {
+    background-color: color-mix(in srgb, oklch(12.9% 0.042 264.695) 85%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-slate-950) 85%, transparent);
+    }
+  }
+  .bg-violet-600\/10 {
+    background-color: color-mix(in srgb, oklch(54.1% 0.281 293.009) 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-violet-600) 10%, transparent);
+    }
+  }
+  .bg-gradient-to-br {
+    --tw-gradient-position: to bottom right in oklab;
+    background-image: linear-gradient(var(--tw-gradient-stops));
+  }
+  .bg-gradient-to-r {
+    --tw-gradient-position: to right in oklab;
+    background-image: linear-gradient(var(--tw-gradient-stops));
+  }
+  .from-amber-200 {
+    --tw-gradient-from: var(--color-amber-200);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-cyan-200 {
+    --tw-gradient-from: var(--color-cyan-200);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-cyan-300 {
+    --tw-gradient-from: var(--color-cyan-300);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-cyan-400 {
+    --tw-gradient-from: var(--color-cyan-400);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-cyan-500\/20 {
+    --tw-gradient-from: color-mix(in srgb, oklch(71.5% 0.143 215.221) 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-gradient-from: color-mix(in oklab, var(--color-cyan-500) 20%, transparent);
+    }
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-emerald-400 {
+    --tw-gradient-from: var(--color-emerald-400);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-fuchsia-500 {
+    --tw-gradient-from: var(--color-fuchsia-500);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-fuchsia-500\/15 {
+    --tw-gradient-from: color-mix(in srgb, oklch(66.7% 0.295 322.15) 15%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-gradient-from: color-mix(in oklab, var(--color-fuchsia-500) 15%, transparent);
+    }
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .via-lime-400 {
+    --tw-gradient-via: var(--color-lime-400);
+    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+  .via-pink-400 {
+    --tw-gradient-via: var(--color-pink-400);
+    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+  .via-pink-500 {
+    --tw-gradient-via: var(--color-pink-500);
+    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+  .via-sky-400 {
+    --tw-gradient-via: var(--color-sky-400);
+    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+  .via-slate-900\/70 {
+    --tw-gradient-via: color-mix(in srgb, oklch(20.8% 0.042 265.755) 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-gradient-via: color-mix(in oklab, var(--color-slate-900) 70%, transparent);
+    }
+    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+  .via-white {
+    --tw-gradient-via: var(--color-white);
+    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+  .to-amber-400 {
+    --tw-gradient-to: var(--color-amber-400);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-cyan-300 {
+    --tw-gradient-to: var(--color-cyan-300);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-cyan-500\/15 {
+    --tw-gradient-to: color-mix(in srgb, oklch(71.5% 0.143 215.221) 15%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-gradient-to: color-mix(in oklab, var(--color-cyan-500) 15%, transparent);
+    }
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-fuchsia-200 {
+    --tw-gradient-to: var(--color-fuchsia-200);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-fuchsia-400 {
+    --tw-gradient-to: var(--color-fuchsia-400);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-fuchsia-500\/20 {
+    --tw-gradient-to: color-mix(in srgb, oklch(66.7% 0.295 322.15) 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-gradient-to: color-mix(in oklab, var(--color-fuchsia-500) 20%, transparent);
+    }
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-violet-500 {
+    --tw-gradient-to: var(--color-violet-500);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .bg-clip-text {
+    background-clip: text;
+  }
+  .p-0\.5 {
+    padding: calc(var(--spacing) * 0.5);
+  }
+  .p-3\.5 {
+    padding: calc(var(--spacing) * 3.5);
+  }
+  .p-5 {
+    padding: calc(var(--spacing) * 5);
+  }
+  .p-6 {
+    padding: calc(var(--spacing) * 6);
+  }
+  .px-3\.5 {
+    padding-inline: calc(var(--spacing) * 3.5);
+  }
+  .px-4 {
+    padding-inline: calc(var(--spacing) * 4);
+  }
+  .px-5 {
+    padding-inline: calc(var(--spacing) * 5);
+  }
+  .px-6 {
+    padding-inline: calc(var(--spacing) * 6);
+  }
+  .px-7 {
+    padding-inline: calc(var(--spacing) * 7);
+  }
+  .py-1\.5 {
+    padding-block: calc(var(--spacing) * 1.5);
+  }
+  .py-2 {
+    padding-block: calc(var(--spacing) * 2);
+  }
+  .py-2\.5 {
+    padding-block: calc(var(--spacing) * 2.5);
+  }
+  .py-3 {
+    padding-block: calc(var(--spacing) * 3);
+  }
+  .py-3\.5 {
+    padding-block: calc(var(--spacing) * 3.5);
+  }
+  .py-8 {
+    padding-block: calc(var(--spacing) * 8);
+  }
+  .pt-6 {
+    padding-top: calc(var(--spacing) * 6);
+  }
+  .text-center {
+    text-align: center;
+  }
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+  .text-2xl {
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+  }
+  .text-3xl {
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
+  }
+  .text-base {
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+  }
+  .text-sm {
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+  }
+  .text-xl {
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
+  .text-xs {
+    font-size: var(--text-xs);
+    line-height: var(--tw-leading, var(--text-xs--line-height));
+  }
+  .text-\[10px\] {
+    font-size: 10px;
+  }
+  .text-\[11px\] {
+    font-size: 11px;
+  }
+  .leading-relaxed {
+    --tw-leading: var(--leading-relaxed);
+    line-height: var(--leading-relaxed);
+  }
+  .leading-tight {
+    --tw-leading: var(--leading-tight);
+    line-height: var(--leading-tight);
+  }
+  .font-black {
+    --tw-font-weight: var(--font-weight-black);
+    font-weight: var(--font-weight-black);
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+  }
+  .font-extrabold {
+    --tw-font-weight: var(--font-weight-extrabold);
+    font-weight: var(--font-weight-extrabold);
+  }
+  .font-medium {
+    --tw-font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-medium);
+  }
+  .font-semibold {
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+  }
+  .tracking-\[0\.2em\] {
+    --tw-tracking: 0.2em;
+    letter-spacing: 0.2em;
+  }
+  .tracking-\[0\.22em\] {
+    --tw-tracking: 0.22em;
+    letter-spacing: 0.22em;
+  }
+  .tracking-tight {
+    --tw-tracking: var(--tracking-tight);
+    letter-spacing: var(--tracking-tight);
+  }
+  .tracking-wide {
+    --tw-tracking: var(--tracking-wide);
+    letter-spacing: var(--tracking-wide);
+  }
+  .tracking-wider {
+    --tw-tracking: var(--tracking-wider);
+    letter-spacing: var(--tracking-wider);
+  }
+  .tracking-widest {
+    --tw-tracking: var(--tracking-widest);
+    letter-spacing: var(--tracking-widest);
+  }
+  .text-amber-200 {
+    color: var(--color-amber-200);
+  }
+  .text-amber-200\/90 {
+    color: color-mix(in srgb, oklch(92.4% 0.12 95.746) 90%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-amber-200) 90%, transparent);
+    }
+  }
+  .text-amber-300 {
+    color: var(--color-amber-300);
+  }
+  .text-cyan-200 {
+    color: var(--color-cyan-200);
+  }
+  .text-cyan-300 {
+    color: var(--color-cyan-300);
+  }
+  .text-cyan-400 {
+    color: var(--color-cyan-400);
+  }
+  .text-emerald-400 {
+    color: var(--color-emerald-400);
+  }
+  .text-pink-200 {
+    color: var(--color-pink-200);
+  }
+  .text-pink-300 {
+    color: var(--color-pink-300);
+  }
+  .text-pink-400 {
+    color: var(--color-pink-400);
+  }
+  .text-rose-300 {
+    color: var(--color-rose-300);
+  }
+  .text-slate-100 {
+    color: var(--color-slate-100);
+  }
+  .text-slate-200 {
+    color: var(--color-slate-200);
+  }
+  .text-slate-300 {
+    color: var(--color-slate-300);
+  }
+  .text-slate-500 {
+    color: var(--color-slate-500);
+  }
+  .text-slate-600 {
+    color: var(--color-slate-600);
+  }
+  .text-slate-950 {
+    color: var(--color-slate-950);
+  }
+  .text-transparent {
+    color: transparent;
+  }
+  .text-white {
+    color: var(--color-white);
+  }
+  .uppercase {
+    text-transform: uppercase;
+  }
+  .antialiased {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .placeholder-slate-500::placeholder {
+    color: var(--color-slate-500);
+  }
+  .opacity-0 {
+    opacity: 0%;
+  }
+  .opacity-70 {
+    opacity: 70%;
+  }
+  .opacity-75 {
+    opacity: 75%;
+  }
+  .shadow-\[0_0_16px_rgba\(34\,211\,238\,0\.7\)\] {
+    --tw-shadow: 0 0 16px var(--tw-shadow-color, rgba(34,211,238,0.7));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_0_16px_rgba\(52\,211\,153\,0\.7\)\] {
+    --tw-shadow: 0 0 16px var(--tw-shadow-color, rgba(52,211,153,0.7));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_0_16px_rgba\(236\,72\,153\,0\.75\)\] {
+    --tw-shadow: 0 0 16px var(--tw-shadow-color, rgba(236,72,153,0.75));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_0_20px_rgba\(244\,63\,94\,0\.25\)\] {
+    --tw-shadow: 0 0 20px var(--tw-shadow-color, rgba(244,63,94,0.25));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-\[0_0_25px_rgba\(34\,211\,238\,0\.28\)\] {
+    --tw-shadow: 0 0 25px var(--tw-shadow-color, rgba(34,211,238,0.28));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-inner {
+    --tw-shadow: inset 0 2px 4px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.05));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .blur-3xl {
+    --tw-blur: blur(var(--blur-3xl));
+    filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+  }
+  .filter {
+    filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+  }
+  .backdrop-blur-md {
+    --tw-backdrop-blur: blur(var(--blur-md));
+    -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+    backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+  }
+  .backdrop-blur-xl {
+    --tw-backdrop-blur: blur(var(--blur-xl));
+    -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+    backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+  }
+  .backdrop-filter {
+    -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+    backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+  }
+  .transition {
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-all {
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .duration-500 {
+    --tw-duration: 500ms;
+    transition-duration: 500ms;
+  }
+  .ease-in-out {
+    --tw-ease: var(--ease-in-out);
+    transition-timing-function: var(--ease-in-out);
+  }
+  .ease-out {
+    --tw-ease: var(--ease-out);
+    transition-timing-function: var(--ease-out);
+  }
+  .selection\:bg-fuchsia-500\/40 ::selection {
+    background-color: color-mix(in srgb, oklch(66.7% 0.295 322.15) 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-fuchsia-500) 40%, transparent);
+    }
+  }
+  .selection\:bg-fuchsia-500\/40::selection {
+    background-color: color-mix(in srgb, oklch(66.7% 0.295 322.15) 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-fuchsia-500) 40%, transparent);
+    }
+  }
+  .selection\:text-white ::selection {
+    color: var(--color-white);
+  }
+  .selection\:text-white::selection {
+    color: var(--color-white);
+  }
+  @media (hover: hover) {
+    .hover\:bg-slate-800:hover {
+      background-color: var(--color-slate-800);
+    }
+    .hover\:bg-slate-800\/90:hover {
+      background-color: color-mix(in srgb, oklch(27.9% 0.041 260.031) 90%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:bg-slate-800\/90:hover {
+        background-color: color-mix(in oklab, var(--color-slate-800) 90%, transparent);
+      }
+    }
+  }
+  .focus\:border-cyan-400:focus {
+    border-color: var(--color-cyan-400);
+  }
+  .focus\:ring-2:focus {
+    --tw-ring-shadow: var(--tw-ring-inset,) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .focus\:ring-cyan-400\/40:focus {
+    --tw-ring-color: color-mix(in srgb, oklch(78.9% 0.154 211.53) 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-ring-color: color-mix(in oklab, var(--color-cyan-400) 40%, transparent);
+    }
+  }
+  .focus\:outline-none:focus {
+    --tw-outline-style: none;
+    outline-style: none;
+  }
+  @media (width >= 40rem) {
+    .sm\:h-5 {
+      height: calc(var(--spacing) * 5);
+    }
+    .sm\:h-16 {
+      height: calc(var(--spacing) * 16);
+    }
+    .sm\:h-\[28rem\] {
+      height: 28rem;
+    }
+    .sm\:h-\[30rem\] {
+      height: 30rem;
+    }
+    .sm\:w-5 {
+      width: calc(var(--spacing) * 5);
+    }
+    .sm\:w-20 {
+      width: calc(var(--spacing) * 20);
+    }
+    .sm\:w-28 {
+      width: calc(var(--spacing) * 28);
+    }
+    .sm\:w-\[28rem\] {
+      width: 28rem;
+    }
+    .sm\:w-\[30rem\] {
+      width: 30rem;
+    }
+    .sm\:gap-3 {
+      gap: calc(var(--spacing) * 3);
+    }
+    .sm\:p-4 {
+      padding: calc(var(--spacing) * 4);
+    }
+    .sm\:p-8 {
+      padding: calc(var(--spacing) * 8);
+    }
+    .sm\:p-9 {
+      padding: calc(var(--spacing) * 9);
+    }
+    .sm\:py-12 {
+      padding-block: calc(var(--spacing) * 12);
+    }
+    .sm\:text-2xl {
+      font-size: var(--text-2xl);
+      line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+    .sm\:text-3xl {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+    .sm\:text-4xl {
+      font-size: var(--text-4xl);
+      line-height: var(--tw-leading, var(--text-4xl--line-height));
+    }
+    .sm\:text-base {
+      font-size: var(--text-base);
+      line-height: var(--tw-leading, var(--text-base--line-height));
+    }
+    .sm\:text-lg {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+    .sm\:text-sm {
+      font-size: var(--text-sm);
+      line-height: var(--tw-leading, var(--text-sm--line-height));
+    }
+    .sm\:text-xs {
+      font-size: var(--text-xs);
+      line-height: var(--tw-leading, var(--text-xs--line-height));
+    }
+  }
+  @media (width >= 48rem) {
+    .md\:text-\[2\.65rem\] {
+      font-size: 2.65rem;
+    }
+  }
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ease {
+  syntax: "*";
+  inherits: false;
+}
+@keyframes ping {
+  75%, 100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+@keyframes pulse {
+  50% {
+    opacity: 0.5;
+  }
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-scale-z: 1;
+      --tw-rotate-x: initial;
+      --tw-rotate-y: initial;
+      --tw-rotate-z: initial;
+      --tw-skew-x: initial;
+      --tw-skew-y: initial;
+      --tw-space-y-reverse: 0;
+      --tw-border-style: solid;
+      --tw-gradient-position: initial;
+      --tw-gradient-from: #0000;
+      --tw-gradient-via: #0000;
+      --tw-gradient-to: #0000;
+      --tw-gradient-stops: initial;
+      --tw-gradient-via-stops: initial;
+      --tw-gradient-from-position: 0%;
+      --tw-gradient-via-position: 50%;
+      --tw-gradient-to-position: 100%;
+      --tw-leading: initial;
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-blur: initial;
+      --tw-brightness: initial;
+      --tw-contrast: initial;
+      --tw-grayscale: initial;
+      --tw-hue-rotate: initial;
+      --tw-invert: initial;
+      --tw-opacity: initial;
+      --tw-saturate: initial;
+      --tw-sepia: initial;
+      --tw-drop-shadow: initial;
+      --tw-drop-shadow-color: initial;
+      --tw-drop-shadow-alpha: 100%;
+      --tw-drop-shadow-size: initial;
+      --tw-backdrop-blur: initial;
+      --tw-backdrop-brightness: initial;
+      --tw-backdrop-contrast: initial;
+      --tw-backdrop-grayscale: initial;
+      --tw-backdrop-hue-rotate: initial;
+      --tw-backdrop-invert: initial;
+      --tw-backdrop-opacity: initial;
+      --tw-backdrop-saturate: initial;
+      --tw-backdrop-sepia: initial;
+      --tw-duration: initial;
+      --tw-ease: initial;
+    }
+  }
+}
+
+  </style>
+  <style id="custom-effects">
+    :root {
+      color-scheme: dark;
+    }
+
+    * {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      min-height: 100dvh;
+      background-color: #050611;
+      overflow-x: hidden;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    /* Subtle cyberpunk background grid & neon ambient orbs */
+    .bg-neon-grid {
+      background-image:
+        linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(217, 70, 239, 0.05) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(18px, -22px, 0) scale(1.06); }
+    }
+
+    @keyframes floatSlowReverse {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(-20px, 18px, 0) scale(1.08); }
+    }
+
+    .orb-float-1 { animation: floatSlow 9s ease-in-out infinite; }
+    .orb-float-2 { animation: floatSlowReverse 11s ease-in-out infinite; }
+
+    /* Neon vault border glow */
+    .vault-glow {
+      box-shadow:
+        0 0 0 1px rgba(34, 211, 238, 0.3),
+        0 0 32px -6px rgba(34, 211, 238, 0.35),
+        0 0 64px -12px rgba(217, 70, 239, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+
+    .celebration-glass {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.11), rgba(15, 23, 42, 0.68));
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.18),
+        0 0 48px -8px rgba(236, 72, 153, 0.42),
+        0 0 80px -16px rgba(34, 211, 238, 0.36),
+        inset 0 1px 1px rgba(255, 255, 255, 0.25);
+    }
+
+    /* Card error shake */
+    @keyframes vaultShake {
+      0%, 100% { transform: translateX(0); }
+      14% { transform: translateX(-11px) rotate(-0.8deg); }
+      28% { transform: translateX(10px) rotate(0.8deg); }
+      42% { transform: translateX(-8px) rotate(-0.5deg); }
+      56% { transform: translateX(8px) rotate(0.5deg); }
+      72% { transform: translateX(-5px); }
+      86% { transform: translateX(4px); }
+    }
+
+    .animate-vault-shake {
+      animation: vaultShake 0.48s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+    }
+
+    /* Dramatic unlock flash */
+    @keyframes screenFlash {
+      0% { opacity: 0; }
+      18% { opacity: 0.96; }
+      100% { opacity: 0; }
+    }
+
+    .animate-screen-flash {
+      animation: screenFlash 0.72s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Reveal entrance */
+    @keyframes revealPop {
+      0% {
+        opacity: 0;
+        transform: translateY(24px) scale(0.94);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .animate-reveal-pop {
+      animation: revealPop 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Gold badge shimmer */
+    @keyframes goldShimmer {
+      0% { background-position: -180% 0; }
+      100% { background-position: 180% 0; }
+    }
+
+    .gold-badge {
+      background: linear-gradient(110deg, #b45309 0%, #fbbf24 25%, #fef3c7 45%, #f59e0b 65%, #b45309 100%);
+      background-size: 220% 100%;
+      animation: goldShimmer 3.6s linear infinite;
+      box-shadow:
+        0 0 20px rgba(251, 191, 36, 0.45),
+        inset 0 1px 1px rgba(255, 255, 255, 0.65);
+    }
+
+    /* Stat bar shimmer & pulse */
+    @keyframes barShimmer {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(220%); }
+    }
+
+    .stat-fill {
+      transition: width 1.35s cubic-bezier(0.22, 1, 0.36, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stat-fill::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+      animation: barShimmer 2.1s ease-in-out infinite;
+    }
+
+    /* Neon text glow */
+    .headline-glow {
+      text-shadow:
+        0 0 18px rgba(244, 114, 182, 0.55),
+        0 0 36px rgba(34, 211, 238, 0.38);
+    }
+
+    /* Glowing primary CTA button */
+    .btn-neon {
+      background: linear-gradient(135deg, #06b6d4 0%, #8b5cf6 50%, #ec4899 100%);
+      box-shadow:
+        0 0 22px rgba(6, 182, 212, 0.45),
+        0 0 40px rgba(236, 72, 153, 0.32),
+        inset 0 1px 1px rgba(255, 255, 255, 0.35);
+      transition: transform 0.16s ease, box-shadow 0.2s ease, filter 0.2s ease;
+      touch-action: manipulation;
+    }
+
+    .btn-neon:hover {
+      filter: brightness(1.08);
+      box-shadow:
+        0 0 28px rgba(6, 182, 212, 0.65),
+        0 0 52px rgba(236, 72, 153, 0.48),
+        inset 0 1px 1px rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-neon:active {
+      transform: scale(0.97);
+    }
+
+    /* ========================================
+       INTERACTIVE CSS BIRTHDAY CAKE
+       ======================================== */
+    .cake-stage {
+      position: relative;
+      width: 240px;
+      height: 196px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      user-select: none;
+      cursor: pointer;
+    }
+
+    .cake-ambient-glow {
+      position: absolute;
+      top: 4px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 170px;
+      height: 95px;
+      border-radius: 9999px;
+      background: radial-gradient(circle, rgba(251, 191, 36, 0.42) 0%, rgba(249, 115, 22, 0.16) 50%, transparent 75%);
+      pointer-events: none;
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+
+    .cake-stage.extinguished .cake-ambient-glow {
+      opacity: 0;
+      transform: translateX(-50%) scale(0.7);
+    }
+
+    .candles-row {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 26px;
+      margin-bottom: -4px;
+    }
+
+    .candle {
+      position: relative;
+      width: 14px;
+      height: 46px;
+      border-radius: 4px 4px 2px 2px;
+      background: repeating-linear-gradient(
+        -35deg,
+        #f472b6,
+        #f472b6 6px,
+        #fef3c7 6px,
+        #fef3c7 12px
+      );
+      box-shadow:
+        inset -3px 0 6px rgba(0, 0, 0, 0.22),
+        0 2px 8px rgba(0, 0, 0, 0.35);
+    }
+
+    .candle:nth-child(2) {
+      height: 52px;
+      background: repeating-linear-gradient(
+        -35deg,
+        #22d3ee,
+        #22d3ee 6px,
+        #f8fafc 6px,
+        #f8fafc 12px
+      );
+    }
+
+    .candle:nth-child(3) {
+      background: repeating-linear-gradient(
+        -35deg,
+        #fbbf24,
+        #fbbf24 6px,
+        #fffbeb 6px,
+        #fffbeb 12px
+      );
+    }
+
+    .wick {
+      position: absolute;
+      top: -7px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 2.5px;
+      height: 8px;
+      border-radius: 2px;
+      background: #1e293b;
+    }
+
+    @keyframes flameFlicker {
+      0%, 100% {
+        transform: translateX(-50%) scale(1, 1) rotate(-2deg);
+      }
+      25% {
+        transform: translateX(-50%) scale(0.94, 1.07) rotate(2.5deg);
+      }
+      50% {
+        transform: translateX(-50%) scale(1.05, 0.96) rotate(-1.5deg);
+      }
+      75% {
+        transform: translateX(-50%) scale(0.97, 1.04) rotate(2deg);
+      }
+    }
+
+    .flame {
+      position: absolute;
+      top: -29px;
+      left: 50%;
+      width: 16px;
+      height: 24px;
+      border-radius: 50% 50% 48% 48% / 65% 65% 35% 35%;
+      background: radial-gradient(circle at 50% 68%, #fef08a 0%, #fb923c 55%, #ef4444 92%, transparent 100%);
+      box-shadow:
+        0 0 12px 3px rgba(251, 191, 36, 0.8),
+        0 0 24px 6px rgba(249, 115, 22, 0.55);
+      transform-origin: bottom center;
+      animation: flameFlicker 0.85s ease-in-out infinite;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .candle:nth-child(2) .flame {
+      animation-duration: 0.72s;
+      animation-delay: -0.25s;
+    }
+
+    .candle:nth-child(3) .flame {
+      animation-duration: 0.94s;
+      animation-delay: -0.45s;
+    }
+
+    .flame-core {
+      position: absolute;
+      bottom: 3px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 7px;
+      height: 11px;
+      border-radius: 50% 50% 45% 45% / 65% 65% 35% 35%;
+      background: #ffffff;
+      box-shadow: 0 0 6px #fef9c3;
+    }
+
+    .cake-stage.extinguished .flame {
+      opacity: 0;
+      transform: translateX(-50%) scale(0.1, 0.2);
+      animation: none;
+    }
+
+    /* Smoke puffs triggered on blow out */
+    @keyframes smokeRise {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, 0) scale(0.45);
+      }
+      18% {
+        opacity: 0.78;
+      }
+      60% {
+        opacity: 0.45;
+        transform: translate(calc(-50% + var(--drift, 8px)), -32px) scale(1.25);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(calc(-50% - var(--drift, 8px)), -64px) scale(1.9);
+      }
+    }
+
+    .smoke-puff {
+      position: absolute;
+      top: -16px;
+      left: 50%;
+      width: 12px;
+      height: 12px;
+      border-radius: 9999px;
+      background: radial-gradient(circle, rgba(226, 232, 240, 0.85) 0%, rgba(148, 163, 184, 0.35) 55%, transparent 100%);
+      filter: blur(2px);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .cake-stage.extinguished .smoke-puff.puff-1 {
+      --drift: 9px;
+      animation: smokeRise 1.55s ease-out forwards;
+    }
+
+    .cake-stage.extinguished .smoke-puff.puff-2 {
+      --drift: -10px;
+      animation: smokeRise 1.75s ease-out 0.16s forwards;
+    }
+
+    .cake-stage.extinguished .smoke-puff.puff-3 {
+      --drift: 6px;
+      animation: smokeRise 1.95s ease-out 0.32s forwards;
+    }
+
+    /* Cake tiers */
+    .cake-tier-top {
+      position: relative;
+      z-index: 3;
+      width: 146px;
+      height: 44px;
+      border-radius: 14px 14px 6px 6px;
+      background: linear-gradient(180deg, #ec4899 0%, #be185d 100%);
+      box-shadow:
+        inset 0 4px 8px rgba(255, 255, 255, 0.28),
+        inset -8px 0 14px rgba(80, 7, 36, 0.35),
+        0 4px 10px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+    }
+
+    .cake-tier-top::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 16px;
+      background: #fdf2f8;
+      border-radius: 14px 14px 10px 10px;
+      box-shadow: 0 3px 0 rgba(244, 114, 182, 0.4);
+    }
+
+    .cake-drips {
+      position: absolute;
+      top: 10px;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-around;
+      padding: 0 6px;
+    }
+
+    .drip {
+      width: 13px;
+      height: 14px;
+      border-radius: 0 0 9999px 9999px;
+      background: #fdf2f8;
+    }
+
+    .drip.tall { height: 21px; }
+    .drip.short { height: 11px; }
+
+    .cake-tier-bottom {
+      position: relative;
+      z-index: 2;
+      width: 198px;
+      height: 54px;
+      margin-top: -3px;
+      border-radius: 14px 14px 8px 8px;
+      background: linear-gradient(180deg, #4f46e5 0%, #312e81 100%);
+      box-shadow:
+        inset 0 4px 8px rgba(255, 255, 255, 0.2),
+        inset -10px 0 18px rgba(15, 23, 42, 0.45),
+        0 8px 18px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+
+    .cake-tier-bottom::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 15px;
+      background: linear-gradient(90deg, #22d3ee, #a855f7, #f472b6);
+      border-radius: 12px 12px 6px 6px;
+    }
+
+    .sprinkle {
+      position: absolute;
+      width: 7px;
+      height: 3px;
+      border-radius: 9999px;
+    }
+
+    .cake-plate {
+      position: relative;
+      z-index: 1;
+      width: 228px;
+      height: 14px;
+      margin-top: -2px;
+      border-radius: 9999px;
+      background: linear-gradient(180deg, #e2e8f0 0%, #64748b 100%);
+      box-shadow:
+        0 6px 24px rgba(34, 211, 238, 0.35),
+        inset 0 2px 3px rgba(255, 255, 255, 0.85);
+    }
+
+    /* Hide number input arrows if any */
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+  </style>
+</head>
+<body class="bg-[#050611] text-slate-100 antialiased selection:bg-fuchsia-500/40 selection:text-white">
+  <!-- Ambient Background Layers -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+    <div class="absolute inset-0 bg-neon-grid opacity-70"></div>
+    <div class="orb-float-1 absolute -top-28 -left-24 w-80 h-80 sm:w-[28rem] sm:h-[28rem] rounded-full bg-cyan-500/20 blur-3xl"></div>
+    <div class="orb-float-2 absolute -bottom-28 -right-24 w-80 h-80 sm:w-[30rem] sm:h-[30rem] rounded-full bg-fuchsia-500/20 blur-3xl"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 rounded-full bg-violet-600/10 blur-3xl"></div>
+  </div>
+
+  <!-- Full-Screen Neon Confetti Canvas -->
+  <canvas id="confetti-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-40"></canvas>
+
+  <!-- Dramatic Unlock Screen Flash -->
+  <div id="screen-flash" class="fixed inset-0 pointer-events-none z-50 opacity-0 bg-gradient-to-br from-cyan-200 via-white to-fuchsia-200"></div>
+
+  <!-- =========================================================
+       1. MYSTERY LOCK SCREEN (NO NAME REVEALED)
+       ========================================================= -->
+  <main class="relative z-10 min-h-[100dvh] w-full flex flex-col items-center justify-center px-4 py-8 sm:py-12">
+    <section id="lock-screen" class="w-full max-w-md transition-all duration-500">
+      <div id="vault-card" class="vault-glow relative rounded-3xl bg-slate-950/85 backdrop-blur-xl p-6 sm:p-8 border border-cyan-400/25">
+        <!-- Top Status Indicator -->
+        <div class="flex items-center justify-center mb-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-[11px] sm:text-xs font-mono uppercase tracking-[0.2em] text-cyan-300">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-400"></span>
+            </span>
+            ENCRYPTED VAULT // LOCKED
+          </div>
+        </div>
+
+        <!-- Neon Padlock Icon -->
+        <div class="mx-auto mb-5 w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-500/20 to-fuchsia-500/20 border border-cyan-400/35 flex items-center justify-center shadow-[0_0_25px_rgba(34,211,238,0.28)]">
+          <svg class="w-8 h-8 text-cyan-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" />
+          </svg>
+        </div>
+
+        <!-- Lock Screen Title & Subtitle -->
+        <div class="text-center mb-7">
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-white to-fuchsia-400">
+            RESTRICTED VIP ACCESS
+          </h1>
+          <p class="mt-2.5 text-sm sm:text-base text-slate-300 leading-relaxed">
+            Enter the secret unlock date (DD / MM / YYYY) and click the button to reveal.
+          </p>
+        </div>
+
+        <!-- 3 Input Boxes (DD / MM / YYYY) + Glow Button -->
+        <form id="unlock-form" novalidate class="space-y-5">
+          <div class="flex items-center justify-center gap-2 sm:gap-3">
+            <div class="flex flex-col items-center">
+              <label for="input-dd" class="sr-only">Day (DD)</label>
+              <input
+                id="input-dd"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                maxlength="2"
+                autocomplete="off"
+                placeholder="DD"
+                class="w-16 sm:w-20 h-14 sm:h-16 rounded-2xl bg-slate-900/90 border border-slate-700/80 text-center font-mono text-xl sm:text-2xl font-bold tracking-widest text-cyan-200 placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/40 transition-all"
+              />
+              <span class="mt-1.5 text-[10px] font-mono tracking-widest text-slate-500 uppercase">Day</span>
+            </div>
+
+            <span class="text-2xl font-mono font-bold text-slate-600 -mt-5">/</span>
+
+            <div class="flex flex-col items-center">
+              <label for="input-mm" class="sr-only">Month (MM)</label>
+              <input
+                id="input-mm"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                maxlength="2"
+                autocomplete="off"
+                placeholder="MM"
+                class="w-16 sm:w-20 h-14 sm:h-16 rounded-2xl bg-slate-900/90 border border-slate-700/80 text-center font-mono text-xl sm:text-2xl font-bold tracking-widest text-cyan-200 placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/40 transition-all"
+              />
+              <span class="mt-1.5 text-[10px] font-mono tracking-widest text-slate-500 uppercase">Month</span>
+            </div>
+
+            <span class="text-2xl font-mono font-bold text-slate-600 -mt-5">/</span>
+
+            <div class="flex flex-col items-center">
+              <label for="input-yyyy" class="sr-only">Year (YYYY)</label>
+              <input
+                id="input-yyyy"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                maxlength="4"
+                autocomplete="off"
+                placeholder="YYYY"
+                class="w-24 sm:w-28 h-14 sm:h-16 rounded-2xl bg-slate-900/90 border border-slate-700/80 text-center font-mono text-xl sm:text-2xl font-bold tracking-widest text-cyan-200 placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/40 transition-all"
+              />
+              <span class="mt-1.5 text-[10px] font-mono tracking-widest text-slate-500 uppercase">Year</span>
+            </div>
+          </div>
+
+          <!-- Cheeky Error Alert -->
+          <div
+            id="error-alert"
+            role="alert"
+            aria-live="assertive"
+            class="hidden rounded-xl bg-rose-500/15 border border-rose-500/50 px-4 py-2.5 text-center text-sm font-semibold text-rose-300 shadow-[0_0_20px_rgba(244,63,94,0.25)]"
+          >
+            Access Denied! Wrong date, try again.
+          </div>
+
+          <!-- Glowing Unlock Button -->
+          <button
+            id="unlock-btn"
+            type="submit"
+            class="btn-neon w-full min-h-[54px] rounded-2xl px-6 py-3.5 font-extrabold text-base sm:text-lg tracking-widest uppercase text-white flex items-center justify-center gap-2.5 cursor-pointer"
+          >
+            <span>UNLOCK NOW</span>
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 10.5V6.75a4.5 4.5 0 1 1 9 0v3.75M3.75 21.75h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H3.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" />
+            </svg>
+          </button>
+        </form>
+
+        <p class="mt-5 text-center text-xs font-mono text-slate-500 tracking-wide">
+          PASSCODE PROTOCOL // VIP CLEARANCE REQUIRED
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. THE BIG REVEAL (HIDDEN UNTIL UNLOCKED)
+         ========================================================= -->
+    <section id="reveal-screen" class="hidden w-full max-w-xl">
+      <!-- Floating Audio Controls -->
+      <div class="flex justify-end gap-2 mb-3">
+        <button
+          id="replay-audio-btn"
+          type="button"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-slate-900/75 hover:bg-slate-800/90 backdrop-blur-md border border-white/15 text-xs font-semibold text-cyan-200 transition cursor-pointer"
+        >
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M18 3a1 1 0 0 0-1.196-.98l-10 2A1 1 0 0 0 6 5v9.114A4.369 4.369 0 0 0 5 14c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2V7.82l8-1.6v5.894A4.37 4.37 0 0 0 15 12c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2V3Z" />
+          </svg>
+          <span>Replay 8-Bit Tune</span>
+        </button>
+        <button
+          id="mute-audio-btn"
+          type="button"
+          aria-pressed="false"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-slate-900/75 hover:bg-slate-800/90 backdrop-blur-md border border-white/15 text-xs font-semibold text-slate-200 transition cursor-pointer"
+        >
+          <span id="mute-label">Sound: ON</span>
+        </button>
+      </div>
+
+      <!-- Glowing Glassmorphism Celebration Card -->
+      <div class="celebration-glass rounded-3xl p-6 sm:p-9 relative overflow-hidden">
+        <!-- Verified Gold Badge -->
+        <div class="flex justify-center mb-5">
+          <div class="gold-badge inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-slate-950 font-extrabold text-xs sm:text-sm tracking-wider uppercase">
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-slate-950 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M8.603 3.799A4.49 4.49 0 0 1 12 2.25c1.357 0 2.573.6 3.397 1.549a4.49 4.49 0 0 1 3.498 1.307 4.491 4.491 0 0 1 1.307 3.497A4.49 4.49 0 0 1 21.75 12a4.49 4.49 0 0 1-1.549 3.397 4.491 4.491 0 0 1-1.307 3.497 4.491 4.491 0 0 1-3.497 1.307A4.49 4.49 0 0 1 12 21.75a4.49 4.49 0 0 1-3.397-1.549 4.49 4.49 0 0 1-3.498-1.306 4.491 4.491 0 0 1-1.307-3.498A4.49 4.49 0 0 1 2.25 12c0-1.357.6-2.573 1.549-3.397a4.49 4.49 0 0 1 1.307-3.497 4.49 4.49 0 0 1 3.497-1.307Zm7.007 6.387a.75.75 0 1 0-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 0 0-1.06 1.06l2.25 2.25a.75.75 0 0 0 1.14-.094l3.75-5.25Z" clip-rule="evenodd" />
+            </svg>
+            <span>VERIFIED VIP &bull; 11-12-2026</span>
+          </div>
+        </div>
+
+        <!-- Big Headline -->
+        <h1 class="headline-glow text-center text-3xl sm:text-4xl md:text-[2.65rem] font-black leading-tight tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-pink-400 to-cyan-300">
+          SURPRISE! HAPPY BIRTHDAY ANVESH SEXY BOY!
+        </h1>
+
+        <!-- 3 Cheeky Animated Stat Bars -->
+        <div class="mt-7 space-y-4">
+          <!-- Stat 1 -->
+          <div class="rounded-2xl bg-slate-950/55 border border-white/10 p-3.5 sm:p-4">
+            <div class="flex items-center justify-between gap-2 text-xs sm:text-sm font-bold mb-2">
+              <span class="text-pink-200">Sexy Level: 999% (Dangerously High)</span>
+              <span class="font-mono text-pink-400 shrink-0 animate-pulse">MAX++</span>
+            </div>
+            <div class="h-3.5 w-full rounded-full bg-slate-900/90 border border-white/10 overflow-hidden p-0.5">
+              <div id="bar-sexy" style="width: 0%" class="stat-fill h-full rounded-full bg-gradient-to-r from-fuchsia-500 via-pink-500 to-amber-400 shadow-[0_0_16px_rgba(236,72,153,0.75)]"></div>
+            </div>
+          </div>
+
+          <!-- Stat 2 -->
+          <div class="rounded-2xl bg-slate-950/55 border border-white/10 p-3.5 sm:p-4">
+            <div class="flex items-center justify-between gap-2 text-xs sm:text-sm font-bold mb-2">
+              <span class="text-cyan-200">Rizz Meter: 100% Certified</span>
+              <span class="font-mono text-cyan-400 shrink-0">100%</span>
+            </div>
+            <div class="h-3.5 w-full rounded-full bg-slate-900/90 border border-white/10 overflow-hidden p-0.5">
+              <div id="bar-rizz" style="width: 0%" class="stat-fill h-full rounded-full bg-gradient-to-r from-cyan-400 via-sky-400 to-violet-500 shadow-[0_0_16px_rgba(34,211,238,0.7)]"></div>
+            </div>
+          </div>
+
+          <!-- Stat 3 -->
+          <div class="rounded-2xl bg-slate-950/55 border border-white/10 p-3.5 sm:p-4">
+            <div class="flex items-center justify-between gap-2 text-xs sm:text-sm font-bold mb-2">
+              <span class="text-amber-200">Birthday Treat Pending: 100%</span>
+              <span class="font-mono text-emerald-400 shrink-0">DUE NOW</span>
+            </div>
+            <div class="h-3.5 w-full rounded-full bg-slate-900/90 border border-white/10 overflow-hidden p-0.5">
+              <div id="bar-treat" style="width: 0%" class="stat-fill h-full rounded-full bg-gradient-to-r from-emerald-400 via-lime-400 to-amber-400 shadow-[0_0_16px_rgba(52,211,153,0.7)]"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cheeky Birthday Wish Box -->
+        <div class="mt-6 rounded-2xl bg-gradient-to-br from-fuchsia-500/15 via-slate-900/70 to-cyan-500/15 border border-pink-400/30 p-5 text-center shadow-inner">
+          <p class="text-xs font-mono uppercase tracking-[0.22em] text-amber-300 font-bold mb-2">
+            Official VIP Birthday Decree
+          </p>
+          <p class="text-sm sm:text-base text-slate-100 leading-relaxed font-medium">
+            Wishing you an unforgettable year ahead packed with massive wins, nonstop laughs, and limitless rizz!
+            <span class="block mt-2 text-pink-300 font-bold">
+              Friendly legal notice: your grand birthday party treat is officially due—no excuses accepted!
+            </span>
+          </p>
+        </div>
+
+        <!-- Interactive CSS Birthday Cake -->
+        <div class="mt-8 pt-6 border-t border-white/15 flex flex-col items-center">
+          <div id="cake-stage" class="cake-stage" role="button" tabindex="0" aria-label="Interactive birthday cake with glowing candles">
+            <div class="cake-ambient-glow"></div>
+
+            <!-- 3 Glowing Candles with Smoke Puffs -->
+            <div class="candles-row">
+              <div class="candle">
+                <div class="wick"></div>
+                <div class="flame"><div class="flame-core"></div></div>
+                <div class="smoke-puff puff-1"></div>
+                <div class="smoke-puff puff-2"></div>
+                <div class="smoke-puff puff-3"></div>
+              </div>
+              <div class="candle">
+                <div class="wick"></div>
+                <div class="flame"><div class="flame-core"></div></div>
+                <div class="smoke-puff puff-1"></div>
+                <div class="smoke-puff puff-2"></div>
+                <div class="smoke-puff puff-3"></div>
+              </div>
+              <div class="candle">
+                <div class="wick"></div>
+                <div class="flame"><div class="flame-core"></div></div>
+                <div class="smoke-puff puff-1"></div>
+                <div class="smoke-puff puff-2"></div>
+                <div class="smoke-puff puff-3"></div>
+              </div>
+            </div>
+
+            <!-- Top Tier -->
+            <div class="cake-tier-top">
+              <div class="cake-drips">
+                <div class="drip short"></div>
+                <div class="drip tall"></div>
+                <div class="drip"></div>
+                <div class="drip tall"></div>
+                <div class="drip short"></div>
+              </div>
+              <span class="sprinkle bg-cyan-300" style="top: 6px; left: 22px; transform: rotate(22deg);"></span>
+              <span class="sprinkle bg-amber-300" style="top: 5px; left: 58px; transform: rotate(-18deg);"></span>
+              <span class="sprinkle bg-fuchsia-400" style="top: 7px; left: 96px; transform: rotate(35deg);"></span>
+              <span class="sprinkle bg-lime-300" style="top: 6px; left: 120px; transform: rotate(-28deg);"></span>
+            </div>
+
+            <!-- Bottom Tier -->
+            <div class="cake-tier-bottom">
+              <span class="sprinkle bg-amber-300" style="top: 24px; left: 24px; transform: rotate(-15deg);"></span>
+              <span class="sprinkle bg-cyan-300" style="top: 34px; left: 54px; transform: rotate(28deg);"></span>
+              <span class="sprinkle bg-pink-300" style="top: 22px; left: 92px; transform: rotate(-32deg);"></span>
+              <span class="sprinkle bg-lime-300" style="top: 36px; left: 128px; transform: rotate(15deg);"></span>
+              <span class="sprinkle bg-amber-200" style="top: 25px; left: 162px; transform: rotate(-22deg);"></span>
+            </div>
+
+            <!-- Pedestal Plate -->
+            <div class="cake-plate"></div>
+          </div>
+
+          <p id="cake-status" class="mt-4 text-xs sm:text-sm font-medium text-amber-200/90 text-center min-h-[20px]">
+            Make a wish and tap below to blow out the candles!
+          </p>
+
+          <div class="mt-3 flex flex-wrap items-center justify-center gap-3">
+            <button
+              id="blow-candles-btn"
+              type="button"
+              class="btn-neon min-h-[48px] rounded-2xl px-7 py-3 font-extrabold text-sm sm:text-base tracking-wider uppercase text-white cursor-pointer"
+            >
+              Blow Out Candles
+            </button>
+            <button
+              id="relight-candles-btn"
+              type="button"
+              class="hidden min-h-[48px] rounded-2xl px-5 py-3 font-bold text-sm tracking-wide bg-slate-900/80 hover:bg-slate-800 border border-white/20 text-slate-200 transition cursor-pointer"
+            >
+              Relight Candles
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      "use strict";
+
+      // =========================================================
+      // PASSCODE CONFIG: 11-12-2026
+      // =========================================================
+      const TARGET_DAY = "11";
+      const TARGET_MONTH = "12";
+      const TARGET_YEAR = "2026";
+
+      // DOM Elements
+      const lockScreen = document.getElementById("lock-screen");
+      const vaultCard = document.getElementById("vault-card");
+      const unlockForm = document.getElementById("unlock-form");
+      const inputDD = document.getElementById("input-dd");
+      const inputMM = document.getElementById("input-mm");
+      const inputYYYY = document.getElementById("input-yyyy");
+      const errorAlert = document.getElementById("error-alert");
+
+      const screenFlash = document.getElementById("screen-flash");
+      const revealScreen = document.getElementById("reveal-screen");
+
+      const barSexy = document.getElementById("bar-sexy");
+      const barRizz = document.getElementById("bar-rizz");
+      const barTreat = document.getElementById("bar-treat");
+
+      const replayAudioBtn = document.getElementById("replay-audio-btn");
+      const muteAudioBtn = document.getElementById("mute-audio-btn");
+      const muteLabel = document.getElementById("mute-label");
+
+      const cakeStage = document.getElementById("cake-stage");
+      const cakeStatus = document.getElementById("cake-status");
+      const blowCandlesBtn = document.getElementById("blow-candles-btn");
+      const relightCandlesBtn = document.getElementById("relight-candles-btn");
+
+      const dateInputs = [inputDD, inputMM, inputYYYY];
+      let unlocked = false;
+      let candlesBlown = false;
+
+      // =========================================================
+      // 1. DATE INPUT ERGONOMICS (MOBILE + DESKTOP)
+      // =========================================================
+      function clearError() {
+        errorAlert.classList.add("hidden");
+      }
+
+      function fillFromPaste(text) {
+        const digits = text.replace(/\D/g, "");
+        if (digits.length >= 8) {
+          inputDD.value = digits.slice(0, 2);
+          inputMM.value = digits.slice(2, 4);
+          inputYYYY.value = digits.slice(4, 8);
+          inputYYYY.focus();
+          return true;
+        }
+        return false;
+      }
+
+      dateInputs.forEach((input, idx) => {
+        input.addEventListener("input", (e) => {
+          clearError();
+          const cleaned = e.target.value.replace(/\D/g, "");
+          const maxLen = parseInt(e.target.getAttribute("maxlength"), 10);
+          e.target.value = cleaned.slice(0, maxLen);
+
+          if (e.target.value.length === maxLen && idx < dateInputs.length - 1) {
+            dateInputs[idx + 1].focus();
+          }
+        });
+
+        input.addEventListener("keydown", (e) => {
+          if (e.key === "Backspace" && e.target.value.length === 0 && idx > 0) {
+            dateInputs[idx - 1].focus();
+          }
+        });
+
+        input.addEventListener("paste", (e) => {
+          const pasted = (e.clipboardData || window.clipboardData)?.getData("text") || "";
+          if (fillFromPaste(pasted)) {
+            e.preventDefault();
+            clearError();
+          }
+        });
+      });
+
+      // =========================================================
+      // 2. WEB AUDIO API 8-BIT SYNTHESIZER (ZERO EXTERNAL FILES)
+      // =========================================================
+      let audioCtx = null;
+      let masterGain = null;
+      let isMuted = false;
+      let activeTimers = [];
+      let activeNodes = [];
+
+      function ensureAudioContext() {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return null;
+        if (!audioCtx) {
+          audioCtx = new AudioContextClass();
+          masterGain = audioCtx.createGain();
+          masterGain.gain.value = isMuted ? 0 : 0.72;
+          masterGain.connect(audioCtx.destination);
+        }
+        if (audioCtx.state === "suspended") {
+          audioCtx.resume().catch(() => {});
+        }
+        return audioCtx;
+      }
+
+      function stopCurrentTune() {
+        activeTimers.forEach((id) => clearTimeout(id));
+        activeTimers = [];
+        activeNodes.forEach((node) => {
+          try { node.stop(); } catch (_) {}
+          try { node.disconnect(); } catch (_) {}
+        });
+        activeNodes = [];
+      }
+
+      function scheduleTone(freq, startTime, duration, type = "square", volume = 0.22) {
+        if (!audioCtx || !masterGain || freq <= 0) return;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, startTime);
+
+        // Crisp 8-bit envelope (fast attack, slight sustain, clean release)
+        gain.gain.setValueAtTime(0.0001, startTime);
+        gain.gain.linearRampToValueAtTime(volume, startTime + 0.014);
+        gain.gain.setValueAtTime(volume * 0.8, startTime + Math.max(0.02, duration - 0.04));
+        gain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+
+        osc.connect(gain);
+        gain.connect(masterGain);
+
+        osc.start(startTime);
+        osc.stop(startTime + duration + 0.02);
+        activeNodes.push(osc);
+      }
+
+      function playErrorBeep() {
+        const ctx = ensureAudioContext();
+        if (!ctx) return;
+        const now = ctx.currentTime + 0.01;
+        scheduleTone(196, now, 0.11, "sawtooth", 0.14);
+        scheduleTone(146.83, now + 0.11, 0.16, "sawtooth", 0.14);
+      }
+
+      function playHappyBirthday8Bit() {
+        const ctx = ensureAudioContext();
+        if (!ctx) return;
+
+        stopCurrentTune();
+
+        // Frequencies (Hz)
+        const N = {
+          C4: 261.63, D4: 293.66, E4: 329.63, F4: 349.23, G4: 392.00, A4: 440.00, B4: 493.88,
+          C5: 523.25, D5: 587.33, E5: 659.25, F5: 698.46, G5: 783.99, C3: 130.81, F3: 174.61, G3: 196.00
+        };
+
+        const beat = 0.34; // Cheerful upbeat tempo
+        // [melodyFreq, beats, bassFreq]
+        const score = [
+          // "Happy birthday to you"
+          [N.G4, 0.65, N.C3],
+          [N.G4, 0.35, 0],
+          [N.A4, 1.0,  N.C3],
+          [N.G4, 1.0,  N.G3],
+          [N.C5, 1.0,  N.C3],
+          [N.B4, 2.0,  N.G3],
+
+          // "Happy birthday to you"
+          [N.G4, 0.65, N.G3],
+          [N.G4, 0.35, 0],
+          [N.A4, 1.0,  N.G3],
+          [N.G4, 1.0,  N.G3],
+          [N.D5, 1.0,  N.G3],
+          [N.C5, 2.0,  N.C3],
+
+          // "Happy birthday dear Anvesh"
+          [N.G4, 0.65, N.C3],
+          [N.G4, 0.35, 0],
+          [N.G5, 1.0,  N.C3],
+          [N.E5, 1.0,  N.C3],
+          [N.C5, 1.0,  N.F3],
+          [N.B4, 1.0,  N.F3],
+          [N.A4, 2.0,  N.F3],
+
+          // "Happy birthday to you!"
+          [N.F5, 0.65, N.F3],
+          [N.F5, 0.35, 0],
+          [N.E5, 1.0,  N.C3],
+          [N.C5, 1.0,  N.G3],
+          [N.D5, 1.0,  N.G3],
+          [N.C5, 2.4,  N.C3]
+        ];
+
+        let t = ctx.currentTime + 0.06;
+        score.forEach(([melody, len, bass]) => {
+          const dur = len * beat;
+          scheduleTone(melody, t, dur * 0.92, "square", 0.18);
+          if (bass > 0) {
+            scheduleTone(bass, t, dur * 0.9, "triangle", 0.24);
+          }
+          t += dur;
+        });
+
+        // Celebratory 8-bit victory arpeggio at the end
+        const arp = [N.C5, N.E5, N.G5, 1046.5];
+        arp.forEach((freq, i) => {
+          scheduleTone(freq, t + i * 0.085, 0.24, "square", 0.14);
+        });
+      }
+
+      function playBlowOutSound() {
+        const ctx = ensureAudioContext();
+        if (!ctx) return;
+
+        // Soft synthesized breath/whoosh using white noise + bandpass sweep
+        const sampleRate = ctx.sampleRate;
+        const length = Math.floor(sampleRate * 0.45);
+        const buffer = ctx.createBuffer(1, length, sampleRate);
+        const data = buffer.getChannelData(0);
+        for (let i = 0; i < length; i++) {
+          data[i] = (Math.random() * 2 - 1) * (1 - i / length);
+        }
+
+        const noise = ctx.createBufferSource();
+        noise.buffer = buffer;
+
+        const filter = ctx.createBiquadFilter();
+        filter.type = "bandpass";
+        filter.frequency.setValueAtTime(1100, ctx.currentTime);
+        filter.frequency.exponentialRampToValueAtTime(280, ctx.currentTime + 0.42);
+        filter.Q.value = 1.6;
+
+        const gain = ctx.createGain();
+        gain.gain.setValueAtTime(0.01, ctx.currentTime);
+        gain.gain.linearRampToValueAtTime(0.32, ctx.currentTime + 0.06);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.45);
+
+        noise.connect(filter);
+        filter.connect(gain);
+        gain.connect(masterGain);
+        noise.start();
+
+        // Sparkle chime right after candles go out
+        const chimeNotes = [523.25, 659.25, 783.99, 1046.5, 1318.51];
+        chimeNotes.forEach((freq, idx) => {
+          scheduleTone(freq, ctx.currentTime + 0.28 + idx * 0.075, 0.28, "triangle", 0.2);
+        });
+      }
+
+      // =========================================================
+      // 3. HIGH-DPI FULL-SCREEN NEON CONFETTI ENGINE
+      // =========================================================
+      const canvas = document.getElementById("confetti-canvas");
+      const ctx2d = canvas.getContext("2d");
+      let particles = [];
+      let rafId = null;
+
+      const NEON_COLORS = [
+        "#22d3ee", // Cyan
+        "#f472b6", // Hot Pink
+        "#fbbf24", // Gold
+        "#a855f7", // Violet
+        "#34d399", // Emerald
+        "#fb7185", // Rose
+        "#38bdf8"  // Sky
+      ];
+
+      function resizeCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.floor(window.innerWidth * dpr);
+        canvas.height = Math.floor(window.innerHeight * dpr);
+        ctx2d.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      window.addEventListener("resize", resizeCanvas);
+      resizeCanvas();
+
+      function spawnBurst(originX, originY, count, spreadAngle = Math.PI * 2, baseAngle = -Math.PI / 2, speedMin = 5, speedMax = 15) {
+        for (let i = 0; i < count; i++) {
+          const angle = baseAngle + (Math.random() - 0.5) * spreadAngle;
+          const speed = speedMin + Math.random() * (speedMax - speedMin);
+          particles.push({
+            x: originX,
+            y: originY,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            size: 6 + Math.random() * 7,
+            color: NEON_COLORS[Math.floor(Math.random() * NEON_COLORS.length)],
+            shape: Math.random() > 0.32 ? "rect" : "circle",
+            rotation: Math.random() * Math.PI * 2,
+            vRot: (Math.random() - 0.5) * 0.25,
+            tiltPhase: Math.random() * Math.PI * 2,
+            tiltSpeed: 0.08 + Math.random() * 0.12,
+            gravity: 0.22 + Math.random() * 0.1,
+            drag: 0.985,
+            alpha: 1,
+            decay: 0.0055 + Math.random() * 0.0045
+          });
+        }
+
+        if (!rafId) {
+          rafId = requestAnimationFrame(renderConfetti);
+        }
+      }
+
+      function launchCelebrationConfetti() {
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        // Center explosion + left/right side cannons
+        spawnBurst(w * 0.5, h * 0.42, 110, Math.PI * 2, -Math.PI / 2, 5, 16);
+        setTimeout(() => {
+          spawnBurst(0, h * 0.72, 70, Math.PI * 0.45, -Math.PI * 0.28, 9, 18);
+          spawnBurst(w, h * 0.72, 70, Math.PI * 0.45, -Math.PI * 0.72, 9, 18);
+        }, 180);
+        setTimeout(() => {
+          spawnBurst(w * 0.5, -10, 80, Math.PI * 0.75, Math.PI / 2, 4, 11);
+        }, 480);
+      }
+
+      function renderConfetti() {
+        ctx2d.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.vx *= p.drag;
+          p.vy = p.vy * p.drag + p.gravity;
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rotation += p.vRot;
+          p.tiltPhase += p.tiltSpeed;
+          p.alpha -= p.decay;
+
+          if (p.alpha <= 0 || p.y > window.innerHeight + 40) {
+            particles.splice(i, 1);
+            continue;
+          }
+
+          ctx2d.save();
+          ctx2d.globalAlpha = Math.max(0, p.alpha);
+          ctx2d.translate(p.x, p.y);
+          ctx2d.rotate(p.rotation);
+          ctx2d.scale(1, Math.cos(p.tiltPhase));
+          ctx2d.fillStyle = p.color;
+          ctx2d.shadowColor = p.color;
+          ctx2d.shadowBlur = 8;
+
+          if (p.shape === "rect") {
+            ctx2d.fillRect(-p.size / 2, -p.size / 3, p.size, p.size * 0.65);
+          } else {
+            ctx2d.beginPath();
+            ctx2d.arc(0, 0, p.size * 0.42, 0, Math.PI * 2);
+            ctx2d.fill();
+          }
+          ctx2d.restore();
+        }
+
+        if (particles.length > 0) {
+          rafId = requestAnimationFrame(renderConfetti);
+        } else {
+          rafId = null;
+          ctx2d.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        }
+      }
+
+      // =========================================================
+      // 4. UNLOCK FLOW & REVEAL TRANSITION
+      // =========================================================
+      function triggerWrongDate() {
+        errorAlert.classList.remove("hidden");
+        vaultCard.classList.remove("animate-vault-shake");
+        void vaultCard.offsetWidth; // Force reflow so repeated shakes trigger reliably
+        vaultCard.classList.add("animate-vault-shake");
+        playErrorBeep();
+      }
+
+      function triggerUnlockReveal() {
+        if (unlocked) return;
+        unlocked = true;
+
+        // Unlock & start Web Audio synchronously inside user gesture
+        ensureAudioContext();
+        playHappyBirthday8Bit();
+
+        // Trigger dramatic screen flash
+        screenFlash.classList.remove("animate-screen-flash");
+        void screenFlash.offsetWidth;
+        screenFlash.classList.add("animate-screen-flash");
+
+        // Launch full-screen neon confetti
+        launchCelebrationConfetti();
+
+        // Transition lock screen -> celebration card
+        lockScreen.classList.add("opacity-0", "scale-95", "pointer-events-none");
+        setTimeout(() => {
+          lockScreen.classList.add("hidden");
+          revealScreen.classList.remove("hidden");
+          revealScreen.classList.add("animate-reveal-pop");
+
+          // Animate stat bars smoothly after reveal mounts
+          requestAnimationFrame(() => {
+            setTimeout(() => {
+              barSexy.style.width = "100%";
+              barRizz.style.width = "100%";
+              barTreat.style.width = "100%";
+            }, 140);
+          });
+        }, 220);
+      }
+
+      unlockForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const dd = inputDD.value.trim().padStart(2, "0");
+        const mm = inputMM.value.trim().padStart(2, "0");
+        const yyyy = inputYYYY.value.trim();
+
+        if (
+          inputDD.value.trim().length > 0 &&
+          inputMM.value.trim().length > 0 &&
+          dd === TARGET_DAY &&
+          mm === TARGET_MONTH &&
+          yyyy === TARGET_YEAR
+        ) {
+          triggerUnlockReveal();
+        } else {
+          triggerWrongDate();
+        }
+      });
+
+      // =========================================================
+      // 5. AUDIO CONTROLS & INTERACTIVE CAKE CANDLES
+      // =========================================================
+      replayAudioBtn.addEventListener("click", () => {
+        if (isMuted) {
+          isMuted = false;
+          muteAudioBtn.setAttribute("aria-pressed", "false");
+          muteLabel.textContent = "Sound: ON";
+          if (masterGain && audioCtx) {
+            masterGain.gain.setValueAtTime(0.72, audioCtx.currentTime);
+          }
+        }
+        playHappyBirthday8Bit();
+      });
+
+      muteAudioBtn.addEventListener("click", () => {
+        isMuted = !isMuted;
+        muteAudioBtn.setAttribute("aria-pressed", String(isMuted));
+        muteLabel.textContent = isMuted ? "Sound: MUTED" : "Sound: ON";
+        if (masterGain && audioCtx) {
+          masterGain.gain.setValueAtTime(isMuted ? 0 : 0.72, audioCtx.currentTime);
+        }
+      });
+
+      function blowOutCandles() {
+        if (candlesBlown) return;
+        candlesBlown = true;
+
+        ensureAudioContext();
+        playBlowOutSound();
+
+        cakeStage.classList.add("extinguished");
+        cakeStatus.textContent = "Wish locked in! Candles out — now go claim that birthday treat!";
+        blowCandlesBtn.classList.add("hidden");
+        relightCandlesBtn.classList.remove("hidden");
+
+        // Final celebratory neon confetti burst
+        const rect = cakeStage.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + 30;
+        spawnBurst(cx, cy, 115, Math.PI * 1.4, -Math.PI / 2, 6, 17);
+        setTimeout(() => {
+          spawnBurst(window.innerWidth * 0.2, window.innerHeight * 0.65, 55, Math.PI * 0.5, -Math.PI * 0.3, 8, 16);
+          spawnBurst(window.innerWidth * 0.8, window.innerHeight * 0.65, 55, Math.PI * 0.5, -Math.PI * 0.7, 8, 16);
+        }, 160);
+      }
+
+      function relightCandles() {
+        candlesBlown = false;
+        cakeStage.classList.remove("extinguished");
+        cakeStatus.textContent = "Candles relit! Make another wish and tap to blow them out.";
+        relightCandlesBtn.classList.add("hidden");
+        blowCandlesBtn.classList.remove("hidden");
+      }
+
+      blowCandlesBtn.addEventListener("click", blowOutCandles);
+      relightCandlesBtn.addEventListener("click", relightCandles);
+      cakeStage.addEventListener("click", () => {
+        if (!candlesBlown) blowOutCandles();
+      });
+      cakeStage.addEventListener("keydown", (e) => {
+        if ((e.key === "Enter" || e.key === " ") && !candlesBlown) {
+          e.preventDefault();
+          blowOutCandles();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
